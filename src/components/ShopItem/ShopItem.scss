@@ -1,0 +1,45 @@
+@import "../index/index.scss";
+
+.ShopItemRoot {
+  @extend .flexBox;
+  @extend .fullWidth;
+}
+
+.ShopItemImage {
+  background: #fff;
+  width: 20%;
+  height: 100px;
+}
+
+.ShopItemTitle {
+  font-size: 20px;
+  line-height: 20px;
+  font-weight: bold;
+}
+
+.ShopItemArea {
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: bold;
+  color : $grey;
+}
+
+.ShopItemIndustry {
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: bold;
+  margin-top: 1%;
+  color : $white;
+  background: #91D5FF;
+}
+
+.ShopItemCount{
+  @extend .alignItemsCenter;
+  color : $red;
+  font-size: 20px;
+  line-height: 20px;
+  -webkit-align-self: flex-end;
+  align-self: flex-end;
+}
+
+

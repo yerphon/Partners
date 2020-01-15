@@ -1,0 +1,6 @@
+@import "../index/index.scss";
+@import "~taro-ui/dist/style/index.scss";
+
+.at-list{
+    @include paddingLeft(2.5%);
+}

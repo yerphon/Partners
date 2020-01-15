@@ -1,0 +1,55 @@
+@import "../../components/index/index.scss";
+
+.uploadPhoto {
+  @extend .flexBox;
+  height: 380px;
+  @extend .fullWidth;
+  background: #f2f2f2;
+}
+
+.circleView {
+  @extend .fullWidth;
+  height: 300px;
+  border-radius: 100px;
+  @extend .Center;
+}
+
+.circleImg {
+  @extend .fullWidth;
+  height: 300px;
+}
+
+.whiteView {
+  @extend .fullWidth;
+  background: white;
+  height: auto;
+}
+
+.selectorChecked {
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.upRightDivider {
+  width: 1px;
+  height: 80%;
+  background: rgba(0, 0, 0, 0.09);
+}
+
+.at-input{
+  padding: 0%;
+  margin: 0%;
+}
+
+.at-input input{
+  @extend .Text;
+  @extend .pickerBlack;
+}
+
+.at-input__input{
+  padding: 0%;
+}
+
+.input-placeholder{
+  @extend .pickerGray;
+}
+

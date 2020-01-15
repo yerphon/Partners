@@ -1,0 +1,84 @@
+@import "../../components/index/index.scss";
+
+.ShopItemImageRoot {
+  @extend .columnBox;
+  @include marginLeft(5%);
+  @include OfFullWidth(90%);
+}
+
+.divider {
+  height: 1px;
+  @include OfFullWidth(100%);
+}
+
+.dividerTop {
+  @include marginTop(5%);
+  height: 1px;
+  @include OfFullWidth(100%);
+}
+
+.dividerEnd {
+  @include marginTop(5%);
+  height: 1px;
+  @include OfFullWidth(100%);
+}
+
+.ShopItemImage {
+  background: #fff;
+  width: 100%;
+  height: 440px;
+}
+
+.ShopItemAvatar {
+  background: #fff;
+  width: 100px;
+  height: 100px;
+}
+
+.ShopItemTitle {
+  font-size: 20px;
+  line-height: 20px;
+  font-weight: bold;
+}
+
+.ShopItemIndustry {
+  @extend .NoWrap;
+  padding: 7px;
+  font-size: 25px;
+  line-height: 25px;
+  font-weight: bold;
+  color : $white;
+  background: #91D5FF;
+}
+
+.ShopItemCount{
+  @extend .Top;
+  color : $red;
+  font-size: 40px;
+  line-height: 40px;
+}
+
+.gridView{
+  width: 100%;
+}
+
+.introView{
+  background-color: #AAAAAA;
+}
+
+.introTextArea{
+  @extend .Center;
+  width: 90%;
+  display: inline-block;
+}
+
+.ShopItemMap{
+  @extend .fullWidth;
+  height: 200px;
+}
+
+.upRightDivider {
+  width: 1px;
+  height: 80%;
+  background: rgba(0, 0, 0, 0.09);
+}

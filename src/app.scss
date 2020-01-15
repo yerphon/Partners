@@ -1,0 +1,12 @@
+$grey: #aaaaaa;
+$white: #ffffff;
+$red: #f5222d;
+$background: #efeff4;
+$black: rgba(0, 0, 0, 1);
+$color-border-light: $black;
+$font-size-lg: 24px;
+.item-content__info-title{
+    padding-left: 2.5%;
+}
+
+@import "~taro-ui/dist/style/index.scss";

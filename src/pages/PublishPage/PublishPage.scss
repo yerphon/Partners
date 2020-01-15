@@ -1,0 +1,9 @@
+@import "../../components/index/index.scss";
+
+.requirementClass{
+    @extend .fullWidth;
+    @extend .Start;
+    @extend .End;
+    width: 90%;
+    height: 90px;
+}

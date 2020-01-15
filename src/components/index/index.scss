@@ -1,0 +1,454 @@
+$grey: #aaaaaa;
+$white: #ffffff;
+$red: #f5222d;
+$background: #efeff4;
+$blue: #118ee9;
+$black: rgba(0, 0, 0, 0.09);
+
+.primaryColor {
+  font-size: 28px;
+  color: $blue;
+}
+
+.bottomView{
+  @extend .fullWidth;
+  height: 80px;
+}
+
+@mixin circle($value: 100px) {
+  border-radius: $value;
+}
+
+@mixin marginLeft($value: 3%) {
+  margin-left: $value;
+}
+
+@mixin marginTop($value: 5%) {
+  margin-top: $value;
+}
+@mixin paddingLeft($value: 3%) {
+  padding-left: $value;
+}
+@mixin paddingRight($value: 3%) {
+  padding-right: $value;
+}
+@mixin OfFullWidth($value: 100%) {
+  width: $value;
+}
+
+@mixin OfFullHeight($value: 100%) {
+  width: $value;
+}
+
+.homeView{
+  height: 1334px;
+}
+.index {
+  height: 1334px;
+}
+
+.flexBox {
+  display: -webkit-flex;
+  display: flex;
+}
+
+.flexEnd {
+  justify-content: flex-end;
+}
+
+.alignSelfEnd {
+  align-self: flex-end;
+}
+
+.Wrap {
+  white-space: pre-wrap;
+}
+
+.NoWrap {
+  white-space: pre;
+}
+
+.columnBox {
+  @extend .flexBox;
+  flex-direction: column;
+  -webkit-flex-direction: column;
+}
+
+//元素位于容器的结尾。
+//弹性盒子元素的侧轴（纵轴）起始位置的边界紧靠住该行的侧轴结束边界。
+.alignEnd {
+  -webkit-align-items: flex-end;
+  align-items: flex-end;
+}
+
+.alignContentCenter {
+  align-content: flex-start;
+  flex-wrap: wrap;
+}
+
+//定义flex子项在flex容器的当前行的侧轴（纵轴）方向上的对齐方式。
+.alignItemsCenter {
+  -webkit-align-items: center;
+  align-items: center;
+}
+//justify-content 用于设置或检索弹性盒子元素在主轴（横轴）方向上的对齐方式。
+.justifyContent-Center {
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.justifyContent-Start {
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.justifyContent-Space-Around {
+  -webkit-justify-content: space-around;
+  justify-content: space-around;
+}
+
+.rowBox {
+  @extend .flexBox;
+  height: auto;
+  flex-direction: row;
+  -webkit-flex-direction: row;
+}
+
+.rowReverseBox{
+  @extend .flexBox;
+  flex-direction: row-reverse;
+  -webkit-flex-direction: row-reverse;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.ninetyOfFullWidth {
+  width: 90%;
+}
+
+.twentyOfFullWidth {
+  width: 20%;
+}
+
+.fullHeight {
+  height: 100%;
+}
+
+.full {
+  width: auto;
+  height: 90%;
+}
+
+.Start {
+  padding-left: 5%;
+}
+
+.End {
+  padding-right: 5%;
+}
+
+.Top {
+  padding-top: 3%;
+}
+
+.Bottom {
+  padding-bottom: 3%;
+}
+
+.PaddingTop10 {
+  padding-top: 10%;
+}
+
+
+.PaddingTop5 {
+  padding-top: 5%;
+}
+
+.PaddingBottom10 {
+  padding-bottom: 10%;
+}
+
+.PaddingBottom5 {
+  padding-bottom: 5%;
+}
+
+.MarginTop15 {
+  margin-top: 15%;
+}
+
+.MarginTop10 {
+  margin-top: 10%;
+}
+.MarginTop3 {
+  margin-top: 3%;
+}
+
+.MarginTop5 {
+  margin-top: 5%;
+}
+
+.MarginBottom3 {
+  margin-bottom: 3%;
+}
+
+.MarginBottom10 {
+  margin-bottom: 10%;
+}
+
+.Center {
+  margin: auto;
+}
+
+.PaddingLeft3 {
+  padding-left: 3%;
+}
+
+.PaddingLeft5 {
+  padding-left: 5%;
+}
+
+.PaddingLeft10 {
+  padding-left: 10%;
+}
+
+.PaddingRight10 {
+  padding-right: 10%;
+}
+
+.MarginLeft3 {
+  margin-left: 3%;
+}
+
+.MarginLeft5 {
+  margin-left: 5%;
+}
+
+.Title {
+  font-size: 40px;
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.Text {
+  font-size: 28px;
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.secondaryText {
+  font-size: 24px;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.blueBackground {
+  background-color: $blue;
+}
+.grayBackground {
+  background-color: $grey;
+}
+
+.smallText {
+  font-size: 20px;
+}
+
+.background {
+  width: 100%;
+  height: 12%;
+  background: #efeff4;
+}
+
+.textCenter {
+  text-align: center;
+}
+
+.swiperItem {
+  text-align: center;
+}
+
+.swiperImage {
+  width: 90%;
+  height: 80%;
+  background: #fff;
+}
+
+.filter {
+  @extend .Start;
+  width: 90%;
+  padding-top: 3%;
+}
+
+.filterViewFixed {
+  position: fixed;
+  top: 0%;
+  background-color: white;
+  width: 100%;
+  z-index: 2;
+}
+
+.filterItem {
+  @extend .flexBox;
+  @extend .Equally;
+  @extend .Center;
+}
+
+.Equally {
+  flex: 1;
+}
+
+.divider {
+  height: 1px;
+}
+
+.dividerView {
+  width: 100%;
+  height: 2px;
+  background-color: $black;
+}
+
+.ShopItem {
+  width: 100%;
+  height: 170px;
+}
+
+.ShopItemRoot {
+  @include OfFullWidth(90%);
+  @extend .Start;
+  @extend .End;
+  @extend .Top;
+  height: 170px;
+}
+
+.IndexRoot{
+  min-height: 1254px;
+}
+
+.searchBarView {
+  @extend .fullWidth;
+  background: $background;
+}
+
+.searchBar {
+  @extend .Start;
+  @extend .alignItemsCenter;
+  width: 75%;
+  height: 90px;
+}
+
+.searchIcon {
+  width: auto;
+  height: 60px;
+  @extend .alignItemsCenter;
+  padding-left: 5%;
+  padding-right: 3%;
+  background: $white;
+}
+
+.searchInput {
+  width: 100%;
+  height: 60px;
+  font-size: 28px;
+  background: $white;
+}
+
+.searchPlace {
+  width: 20%;
+  @extend .NoWrap;
+  @extend .alignItemsCenter;
+  @extend .flexEnd;
+}
+
+.at-accordion__arrow {
+  font-size: 16px;
+}
+
+.optionView {
+  position: absolute;
+  height: auto;
+  width: 100%;
+  z-index: 2;
+  background-color: #ffffff;
+}
+
+.View-hidden {
+  display: none;
+}
+
+.View-inline {
+  display: inline;
+}
+
+.at-list__item::after {
+  left: 0% !important;
+}
+
+.button{
+  width: auto;
+  height: auto;
+  @extend .secondaryText;
+}
+
+.holdRight {
+  margin-left: auto;
+}
+
+.holdLeft {
+  margin-right: auto;
+}
+
+.holdTop {
+  margin-bottom: auto;
+}
+
+.holdBottom {
+  margin-top: auto;
+}
+
+.shade {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+.noticeText {
+  color: #ff6600;
+  @extend .secondaryText;
+}
+
+.noticeView {
+  @extend .fullWidth;
+  height: 80px;
+  background: #fefcec;
+}
+
+.backView {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+
+.rotate90 {
+  transform: rotate(90deg);
+}
+
+.whiteView {
+  @extend .fullWidth;
+  background: white;
+}
+
+.footerView {
+  position: fixed;
+  bottom: 0%;
+  background: #f2f2f2;
+  height: 80px;
+  @extend .fullWidth;
+}
+
+.pickerGray {
+  @extend .Text;
+  color: rgba(0, 0, 0, 0.25);
+}
+
+.pickerBlack {
+  @extend .Text;
+  color: rgba(0, 0, 0, 0.65);
+}
